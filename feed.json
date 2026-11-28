@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "title": "No School & CPS Offices Closed: Thanksgiving Break",
-      "date": "2026-11-27",
-      "display_date": "Friday, November 27, 2026",
-      "time": null,
-      "location": "Cambridge Public Schools",
-      "description": "Upcoming Cambridge Public Schools schedule change.",
-      "action_label": "Open CPS Calendar",
-      "url": "https://www.cpsd.us/all-events",
-      "cost": "Free",
-      "pathways": [
-        "students_families",
-        "just_browsing"
-      ],
-      "source": "CPSD All Events"
-    },
-    {
       "title": "School Committee Meeting",
       "date": "2026-12-01",
       "display_date": "Tuesday, December 1, 2026",
@@ -227,7 +211,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-11-27T19:29:35",
+    "updated_at": "2026-11-28T18:14:58",
     "source_errors": [
       "parking permits: Could not find parking permit deadline.",
       "public health: Could not find mini-grants deadline.",
