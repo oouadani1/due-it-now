@@ -35,23 +35,6 @@
       "source": "City of Boston Assessing"
     },
     {
-      "title": "Check Boston Public Schools Enrollment",
-      "date": null,
-      "display_date": "Ongoing",
-      "time": null,
-      "location": "Boston Public Schools",
-      "description": "Boston families can use the BPS enrollment page to review registration steps, school assignment information, and current enrollment guidance.",
-      "action_label": "Open BPS Enrollment",
-      "url": "https://www.bostonpublicschools.org/enroll",
-      "cost": "Free",
-      "pathways": [
-        "students_families",
-        "education_work",
-        "just_browsing"
-      ],
-      "source": "Boston Public Schools"
-    },
-    {
       "title": "Complete Your Boston Annual Census",
       "date": null,
       "display_date": "Return as soon as possible",
@@ -67,6 +50,22 @@
         "just_browsing"
       ],
       "source": "Boston Elections Commission"
+    },
+    {
+      "title": "Join Boston Public Library ESOL Classes",
+      "date": null,
+      "display_date": "Ongoing",
+      "time": null,
+      "location": "Boston Public Library",
+      "description": "Boston Public Library offers free English-language learning classes and conversation groups for adult learners living in Massachusetts.",
+      "action_label": "Open BPL ESOL",
+      "url": "https://www.bpl.org/esol/",
+      "cost": "Free",
+      "pathways": [
+        "education_work",
+        "just_browsing"
+      ],
+      "source": "Boston Public Library"
     },
     {
       "title": "Track Boston Affordable Housing Lotteries",
@@ -86,7 +85,9 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-11-30T23:26:36",
-    "source_errors": []
+    "updated_at": "2026-12-02T08:01:27",
+    "source_errors": [
+      "boston bps enrollment: HTTP Error 403: Forbidden"
+    ]
   }
 }
