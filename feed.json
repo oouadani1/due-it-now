@@ -50,14 +50,14 @@
       "source": "Cambridge Public Library"
     },
     {
-      "title": "Beginning English Class (Valente)",
+      "title": "One-on-One Tech Help (Boudreau)",
       "date": "2027-01-04",
       "display_date": "Monday, January 4, 2027",
-      "time": "6:00 PM",
-      "location": "Valente Branch, 826 Cambridge St., Cambridge, MA 02141",
-      "description": "Join us for an English for Speakers of Other Languages (ESOL) class!",
+      "time": "1:00 PM",
+      "location": "Boudreau Branch, 245 Concord Ave., Cambridge, MA 02138",
+      "description": "Looking for some basic computer or mobile device guidance?",
       "action_label": "View Program Details",
-      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=db7e80c60b2748cd86ae6901ae130ee5",
+      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=10eb4edec382450d9e464c49a456a9d4",
       "cost": "Free",
       "pathways": [
         "education_work",
@@ -180,7 +180,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-12-03T12:38:41",
+    "updated_at": "2026-12-04T19:09:29",
     "source_errors": [
       "parking permits: Could not find parking permit deadline.",
       "public health: Could not find mini-grants deadline.",
