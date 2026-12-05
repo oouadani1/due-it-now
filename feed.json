@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "Open Crafting (O'Neill)",
+      "date": "2027-01-02",
+      "display_date": "Saturday, January 2, 2027",
+      "time": "2:00 PM",
+      "location": "O'Neill Branch, 70 Rindge Ave., Cambridge, MA 02140",
+      "description": "Come to the O'Neill Branch to create crafts of all types.",
+      "action_label": "View Program Details",
+      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=7b4203d9408f481cb3ddb2cd19ef2b2a",
+      "cost": "Free",
+      "pathways": [
+        "arts",
+        "just_browsing"
+      ],
+      "source": "Cambridge Public Library"
+    },
+    {
       "title": "Wellness for Older Adults: Low-impact Fitness (Virtual)",
       "date": "2027-01-04",
       "display_date": "Monday, January 4, 2027",
@@ -42,22 +58,6 @@
       "description": "Join us for an English for Speakers of Other Languages (ESOL) Class.",
       "action_label": "View Program Details",
       "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=a7948cf7587b413b8e3260a0d16d7ef4",
-      "cost": "Free",
-      "pathways": [
-        "education_work",
-        "just_browsing"
-      ],
-      "source": "Cambridge Public Library"
-    },
-    {
-      "title": "One-on-One Tech Help (Boudreau)",
-      "date": "2027-01-04",
-      "display_date": "Monday, January 4, 2027",
-      "time": "1:00 PM",
-      "location": "Boudreau Branch, 245 Concord Ave., Cambridge, MA 02138",
-      "description": "Looking for some basic computer or mobile device guidance?",
-      "action_label": "View Program Details",
-      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=10eb4edec382450d9e464c49a456a9d4",
       "cost": "Free",
       "pathways": [
         "education_work",
@@ -180,7 +180,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-12-04T19:09:29",
+    "updated_at": "2026-12-05T18:47:36",
     "source_errors": [
       "parking permits: Could not find parking permit deadline.",
       "public health: Could not find mini-grants deadline.",
