@@ -17,6 +17,21 @@
       "source": "Cambridge Public Library"
     },
     {
+      "title": "CPL Nature Club: Morning Bird Watching Walk at Mt. Auburn Cemetery (Collins)",
+      "date": "2027-01-04",
+      "display_date": "Monday, January 4, 2027",
+      "time": "10:15 AM",
+      "location": "Collins Branch, 64 Aberdeen Ave., Cambridge, MA 02138",
+      "description": "Celebrate the New Year by joining us for a morning walk at one of the most renowned bird watching spots in Cambridge, Mount Auburn Cemetery!",
+      "action_label": "View Program Details",
+      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=bf6b994c506843858d54824aaa301114",
+      "cost": "Free",
+      "pathways": [
+        "just_browsing"
+      ],
+      "source": "Cambridge Public Library"
+    },
+    {
       "title": "Wellness for Older Adults: Low-impact Fitness (Virtual)",
       "date": "2027-01-04",
       "display_date": "Monday, January 4, 2027",
@@ -42,22 +57,6 @@
       "description": "Join us for an English for Speakers of Other Languages (ESOL) Class.",
       "action_label": "View Program Details",
       "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=134e8668502a4bffa68845c9e9e4fcf2",
-      "cost": "Free",
-      "pathways": [
-        "education_work",
-        "just_browsing"
-      ],
-      "source": "Cambridge Public Library"
-    },
-    {
-      "title": "English Conversation Practice, Intermediate (O'Neill)",
-      "date": "2027-01-04",
-      "display_date": "Monday, January 4, 2027",
-      "time": "1:00 PM",
-      "location": "O'Neill Branch, 70 Rindge Ave., Cambridge, MA 02140",
-      "description": "Join us for an English for Speakers of Other Languages (ESOL) Class.",
-      "action_label": "View Program Details",
-      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=a7948cf7587b413b8e3260a0d16d7ef4",
       "cost": "Free",
       "pathways": [
         "education_work",
@@ -180,7 +179,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-12-10T00:55:25",
+    "updated_at": "2026-12-11T03:32:57",
     "source_errors": [
       "parking permits: Could not find parking permit deadline.",
       "public health: Could not find mini-grants deadline.",
