@@ -97,22 +97,6 @@
       "source": "Cambridge Housing Department"
     },
     {
-      "title": "Browse Cambridge Arts Events",
-      "date": null,
-      "display_date": "Ongoing",
-      "time": null,
-      "location": "Cambridge",
-      "description": "Cambridge Arts publishes a local arts and culture calendar, festival information, and public art resources.",
-      "action_label": "Open Arts Calendar",
-      "url": "https://www.cambridgema.gov/arts/Calendar",
-      "cost": "Free",
-      "pathways": [
-        "arts",
-        "just_browsing"
-      ],
-      "source": "Cambridge Arts"
-    },
-    {
       "title": "Check Current and Upcoming Cambridge Public Meetings",
       "date": null,
       "display_date": "Ongoing",
@@ -179,7 +163,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-12-13T02:01:27",
+    "updated_at": "2026-12-14T01:57:03",
     "source_errors": [
       "parking permits: Could not find parking permit deadline.",
       "public health: Could not find mini-grants deadline.",
