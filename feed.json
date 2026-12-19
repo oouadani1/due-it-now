@@ -1,6 +1,37 @@
 {
   "items": [
     {
+      "title": "3D Printing 101 (Main)",
+      "date": "2027-01-02",
+      "display_date": "Saturday, January 2, 2027",
+      "time": "9:30 AM",
+      "location": "Main Library, 449 Broadway, Cambridge, MA 02138",
+      "description": "Learn to 3D print items in our library and create a 3D model to print using our Prusa 3D printers!",
+      "action_label": "View Program Details",
+      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=dd54a2d8a0ee41bd8378faca6838b5cf",
+      "cost": "Free",
+      "pathways": [
+        "just_browsing"
+      ],
+      "source": "Cambridge Public Library"
+    },
+    {
+      "title": "Hive Safety Training (Main)",
+      "date": "2027-01-02",
+      "display_date": "Saturday, January 2, 2027",
+      "time": "11:30 AM",
+      "location": "Main Library, 449 Broadway, Cambridge, MA 02138",
+      "description": "Are you interested in using The Hive?",
+      "action_label": "View Program Details",
+      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=e220d4c2f9fb47f195e1132c58064d75",
+      "cost": "Free",
+      "pathways": [
+        "arts",
+        "just_browsing"
+      ],
+      "source": "Cambridge Public Library"
+    },
+    {
       "title": "Open Crafting (O'Neill)",
       "date": "2027-01-02",
       "display_date": "Saturday, January 2, 2027",
@@ -27,39 +58,6 @@
       "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=bf6b994c506843858d54824aaa301114",
       "cost": "Free",
       "pathways": [
-        "just_browsing"
-      ],
-      "source": "Cambridge Public Library"
-    },
-    {
-      "title": "Wellness for Older Adults: Low-impact Fitness (Virtual)",
-      "date": "2027-01-04",
-      "display_date": "Monday, January 4, 2027",
-      "time": "11:45 AM",
-      "location": "Cambridge Public Library",
-      "description": "This class is designed for people of all levels to strengthen the muscles, the heart and the brain--all while having fun and moving to great music!",
-      "action_label": "View Program Details",
-      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=721e4179398249a8b2161765eb9d0b1a",
-      "cost": "Free",
-      "pathways": [
-        "arts",
-        "just_browsing",
-        "older_adults"
-      ],
-      "source": "Cambridge Public Library"
-    },
-    {
-      "title": "Beginner ESOL Class (Central Square)",
-      "date": "2027-01-04",
-      "display_date": "Monday, January 4, 2027",
-      "time": "1:00 PM",
-      "location": "Central Square Branch, 45 Pearl St., Cambridge, MA 02139",
-      "description": "Join us for an English for Speakers of Other Languages (ESOL) Class.",
-      "action_label": "View Program Details",
-      "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/view.aspx?guid=134e8668502a4bffa68845c9e9e4fcf2",
-      "cost": "Free",
-      "pathways": [
-        "education_work",
         "just_browsing"
       ],
       "source": "Cambridge Public Library"
@@ -163,7 +161,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-12-18T16:17:38",
+    "updated_at": "2026-12-19T15:28:58",
     "source_errors": [
       "parking permits: Could not find parking permit deadline.",
       "public health: Could not find mini-grants deadline.",
