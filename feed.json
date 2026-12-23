@@ -79,22 +79,6 @@
       "source": "Cambridge Housing Department"
     },
     {
-      "title": "Apply to Cambridge Rental Applicant Pool",
-      "date": null,
-      "display_date": "Applications accepted on a rolling basis",
-      "time": null,
-      "location": "Cambridge Housing Department",
-      "description": "Cambridge is accepting new preliminary applications for affordable inclusionary rental housing through the Rental Applicant Pool.",
-      "action_label": "Open Rental Applicant Pool",
-      "url": "https://www.cambridgema.gov/CDD/housing/forapplicants/rentalapplicantpool",
-      "cost": "Free",
-      "pathways": [
-        "housing",
-        "just_browsing"
-      ],
-      "source": "Cambridge Housing Department"
-    },
-    {
       "title": "Check Current and Upcoming Cambridge Public Meetings",
       "date": null,
       "display_date": "Ongoing",
@@ -161,7 +145,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-12-22T17:34:22",
+    "updated_at": "2026-12-23T17:23:15",
     "source_errors": [
       "parking permits: Could not find parking permit deadline.",
       "public health: Could not find mini-grants deadline.",
