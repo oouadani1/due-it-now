@@ -63,6 +63,22 @@
       "source": "Cambridge Public Library"
     },
     {
+      "title": "Apply for Cambridge Personal Tax Exemptions",
+      "date": "2027-04-01",
+      "display_date": "Thursday, April 1, 2027",
+      "time": null,
+      "location": "Assessing Office",
+      "description": "Eligible residents can apply for Cambridge personal tax exemptions by the annual filing deadline.",
+      "action_label": "Open Tax Exemptions",
+      "url": "https://www.cambridgema.gov/Services/taxpayerexemptions",
+      "cost": "Free",
+      "pathways": [
+        "renewals",
+        "older_adults"
+      ],
+      "source": "Cambridge Taxpayer Exemptions"
+    },
+    {
       "title": "Apply to Cambridge Homeownership Resale Pool",
       "date": null,
       "display_date": "Applications accepted on a rolling basis",
@@ -145,7 +161,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-12-31T17:55:52",
+    "updated_at": "2027-01-01T18:15:57",
     "source_errors": [
       "parking permits: Could not find parking permit deadline.",
       "public health: Could not find mini-grants deadline.",

@@ -18,6 +18,22 @@
       "source": "City of Boston Age Strong Commission"
     },
     {
+      "title": "License Your Dog in Boston",
+      "date": "2027-03-31",
+      "display_date": "Wednesday, March 31, 2027",
+      "time": null,
+      "location": "Boston Animal Care and Control",
+      "description": "Dog owners must license dogs older than six months before the annual City deadline.",
+      "action_label": "License Your Dog",
+      "url": "https://www.boston.gov/departments/animal-care-and-control/how-license-your-dog",
+      "cost": "$15-$30, waived for some eligible older adults applying by mail or in person",
+      "pathways": [
+        "renewals",
+        "older_adults"
+      ],
+      "source": "City of Boston Animal Care and Control"
+    },
+    {
       "title": "Apply for Boston Property Tax Exemptions",
       "date": "2027-04-01",
       "display_date": "Thursday, April 1, 2027",
@@ -102,7 +118,7 @@
     }
   ],
   "metadata": {
-    "updated_at": "2026-12-31T17:56:10",
+    "updated_at": "2027-01-01T18:16:15",
     "source_errors": [
       "boston bps enrollment: HTTP Error 403: Forbidden"
     ]
